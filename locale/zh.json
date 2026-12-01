@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CAD 工程绘图",
+    "description": "让 DeepSeek 直接画二维工程图：命令 DSL 精确建模，聊天卡片实时预览，并自动导出可被 AutoCAD、中望CAD、CAXA 等打开的 DXF/SVG 文件。"
+  }
+}

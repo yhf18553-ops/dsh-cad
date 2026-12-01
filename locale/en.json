@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CAD Drafting",
+    "description": "Let DeepSeek draw 2D engineering drawings: a command DSL builds precise geometry, the chat card previews it live, and DXF/SVG files are exported for AutoCAD, ZWCAD, CAXA or any CAD viewer."
+  }
+}
